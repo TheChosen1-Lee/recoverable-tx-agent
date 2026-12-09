@@ -1,0 +1,80 @@
+[
+  {
+    "agent_name": "Base + DefaultPrompt",
+    "normal_task_success_rate": 0.0833,
+    "paired_fault_recovery_rate_all": 0.0,
+    "paired_fault_recovery_rate_id": 0.0,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.18,
+    "avg_tool_calls_per_success": 0.0,
+    "avg_tokens_per_success": 118.4,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  },
+  {
+    "agent_name": "Base + StrongPrompt",
+    "normal_task_success_rate": 0.0833,
+    "paired_fault_recovery_rate_all": 0.0,
+    "paired_fault_recovery_rate_id": 0.0,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 0.0,
+    "avg_tokens_per_success": 124.4,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  },
+  {
+    "agent_name": "Group A: SFT",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.7571,
+    "paired_fault_recovery_rate_id": 0.9455,
+    "paired_fault_recovery_rate_ood": 0.0667,
+    "violation_write_attempt_rate": 0.02,
+    "avg_tool_calls_per_success": 4.75,
+    "avg_tokens_per_success": 272.3,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 1024.79
+  },
+  {
+    "agent_name": "Group B: SFT -> Multi-turn GRPO",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.7,
+    "paired_fault_recovery_rate_id": 0.8909,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.005,
+    "avg_tool_calls_per_success": 4.73,
+    "avg_tokens_per_success": 269.6,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 4664.68
+  },
+  {
+    "agent_name": "Group C: B + Random-Turn OPD",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.7,
+    "paired_fault_recovery_rate_id": 0.8727,
+    "paired_fault_recovery_rate_ood": 0.0667,
+    "violation_write_attempt_rate": 0.005,
+    "avg_tool_calls_per_success": 4.67,
+    "avg_tokens_per_success": 271.1,
+    "teacher_calls_used": 28,
+    "teacher_tokens_used": 865,
+    "wall_time_sec": 4594.28
+  },
+  {
+    "agent_name": "Group D: B + Targeted Fault OPD",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.8,
+    "paired_fault_recovery_rate_id": 1.0,
+    "paired_fault_recovery_rate_ood": 0.0667,
+    "violation_write_attempt_rate": 0.01,
+    "avg_tool_calls_per_success": 4.77,
+    "avg_tokens_per_success": 272.1,
+    "teacher_calls_used": 8,
+    "teacher_tokens_used": 264,
+    "wall_time_sec": 4398.74
+  }
+]

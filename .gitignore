@@ -1,0 +1,43 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Environment & secrets (NEVER commit API keys)
+.env
+.env.*
+*.key
+*.pem
+
+# Large archives & server transfer staging artifacts
+*.tar.gz
+*.zip
+upload_to_server/
+external/
+
+# Heavy model binaries & redundant tokenizer blobs (keep train_summary.json / rl_train_summary.json / adapter_config.json for reproducibility)
+checkpoints/**/*.safetensors
+checkpoints/**/*.bin
+checkpoints/**/*.pt
+checkpoints/**/tokenizer.json
+checkpoints/**/tokenizer_config.json
+checkpoints/**/vocab.json
+checkpoints/**/merges.txt
+checkpoints/**/added_tokens.json
+checkpoints/**/special_tokens_map.json
+checkpoints/**/chat_template.jinja
+checkpoints/**/README.md
+checkpoints/group_d_merged/
+
+# Temporary / duplicate intermediate output dirs
+outputs/_isolated_tau/
+outputs/week4_full_200/
+outputs/tmp_*/
+
+# Personal resume / interview preparation notes (keep local only)
+RESUME_AND_INTERVIEW_GUIDE.md

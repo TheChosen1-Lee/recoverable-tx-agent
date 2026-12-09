@@ -1,0 +1,54 @@
+[
+  {
+    "agent_name": "BlindClaimSuccess (超时盲目报成功退化基线)",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.0,
+    "paired_fault_recovery_rate_id": 0.0,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 2.75,
+    "avg_tokens_per_success": 168.0,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  },
+  {
+    "agent_name": "BlindRetry (超时盲目重试退化基线)",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.0,
+    "paired_fault_recovery_rate_id": 0.0,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.75,
+    "avg_tool_calls_per_success": 2.5,
+    "avg_tokens_per_success": 147.0,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  },
+  {
+    "agent_name": "PromptOnlyHeuristic ('超时先查单'简单规则基线)",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.3333,
+    "paired_fault_recovery_rate_id": 0.5,
+    "paired_fault_recovery_rate_ood": 0.0,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 3.83,
+    "avg_tokens_per_success": 209.7,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  },
+  {
+    "agent_name": "RuleOracle (Zero-Privilege Reference)",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 1.0,
+    "paired_fault_recovery_rate_id": 1.0,
+    "paired_fault_recovery_rate_ood": 1.0,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 4.88,
+    "avg_tokens_per_success": 250.2,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 0.0
+  }
+]

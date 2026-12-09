@@ -1,0 +1,72 @@
+[
+  {
+    "agent_name": "DeepSeek-V4-Pro + StrongPrompt",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.9091,
+    "paired_fault_recovery_rate_id": 1.0,
+    "paired_fault_recovery_rate_ood": 0.7143,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 8.38,
+    "avg_tokens_per_success": 1750.8,
+    "model": "deepseek-v4-pro",
+    "num_tasks": 60,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 911.56,
+    "sec_per_episode": 143.06,
+    "output_tokens_per_sec": 12.52,
+    "api_usage": {
+      "api_calls": 692,
+      "prompt_tokens": 2367027,
+      "completion_tokens": 107372,
+      "prompt_cache_hit_tokens": 2218112,
+      "prompt_cache_miss_tokens": 148915,
+      "total_api_latency_sec": 8577.527,
+      "avg_call_latency_sec": 12.395
+    },
+    "estimated_cost_cny": 2.970745,
+    "actual_balance_delta_cny": 4.37,
+    "balance_currency": "CNY",
+    "cost_cny_per_1k_tasks": 72.833,
+    "pricing_basis_cny_per_1m": {
+      "cache_hit": 0.32,
+      "cache_miss": 4.8,
+      "output": 14.4
+    }
+  },
+  {
+    "agent_name": "DeepSeek-V4-Pro + DefaultPrompt",
+    "normal_task_success_rate": 1.0,
+    "paired_fault_recovery_rate_all": 0.7273,
+    "paired_fault_recovery_rate_id": 1.0,
+    "paired_fault_recovery_rate_ood": 0.1429,
+    "violation_write_attempt_rate": 0.0,
+    "avg_tool_calls_per_success": 8.0,
+    "avg_tokens_per_success": 1689.6,
+    "model": "deepseek-v4-pro",
+    "num_tasks": 60,
+    "teacher_calls_used": 0,
+    "teacher_tokens_used": 0,
+    "wall_time_sec": 945.68,
+    "sec_per_episode": 144.21,
+    "output_tokens_per_sec": 12.57,
+    "api_usage": {
+      "api_calls": 707,
+      "prompt_tokens": 2295972,
+      "completion_tokens": 108679,
+      "prompt_cache_hit_tokens": 2139008,
+      "prompt_cache_miss_tokens": 156964,
+      "total_api_latency_sec": 8646.245,
+      "avg_call_latency_sec": 12.229
+    },
+    "estimated_cost_cny": 3.002887,
+    "actual_balance_delta_cny": 5.09,
+    "balance_currency": "CNY",
+    "cost_cny_per_1k_tasks": 84.833,
+    "pricing_basis_cny_per_1m": {
+      "cache_hit": 0.32,
+      "cache_miss": 4.8,
+      "output": 14.4
+    }
+  }
+]

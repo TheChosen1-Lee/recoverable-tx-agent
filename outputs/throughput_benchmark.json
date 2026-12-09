@@ -1,0 +1,7 @@
+{
+  "episodes": 4,
+  "wall_time_sec": 99.68,
+  "sec_per_episode": 24.92,
+  "total_generated_tokens": 1061,
+  "tokens_per_sec": 10.64
+}

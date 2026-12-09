@@ -1,0 +1,10 @@
+# Linux 单卡 GPU 服务器依赖清单（第 2～4 周通用）
+# 注意：特意不包含 torch，避免 pip install 意外升级覆盖服务器预装的 CUDA 驱动匹配版 PyTorch！
+transformers>=4.46.0,<5.0.0
+peft>=0.13.0,<0.16.0
+accelerate>=1.0.0,<1.6.0
+datasets>=3.0.0,<4.0.0
+safetensors>=0.4.3
+sentencepiece>=0.2.0
+tqdm>=4.66.0
+huggingface_hub>=0.26.0,<1.0.0

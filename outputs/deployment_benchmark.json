@@ -1,0 +1,32 @@
+{
+  "engine": "vllm",
+  "dtype": "bfloat16",
+  "model_dir": "/hy-tmp/group_d_merged",
+  "engine_load_sec": 28.11,
+  "num_episodes": 8,
+  "episode_pass_count": 8,
+  "episode_zero_viol_count": 8,
+  "total_episode_wall_sec": 19.26,
+  "single_stream_sec_per_episode": 2.407,
+  "avg_generated_tokens_per_episode": 264.0,
+  "single_stream_tokens_per_sec": 113.52,
+  "avg_ttft_ms": 94.5,
+  "p95_ttft_ms": 109.7,
+  "batched_throughput": {
+    "batch_8": {
+      "batch_size": 8,
+      "wall_sec": 1.318,
+      "generated_tokens": 362,
+      "throughput_tok_per_sec": 274.56,
+      "effective_sec_per_episode": 0.962
+    },
+    "batch_16": {
+      "batch_size": 16,
+      "wall_sec": 2.004,
+      "generated_tokens": 724,
+      "throughput_tok_per_sec": 361.23,
+      "effective_sec_per_episode": 0.731
+    }
+  },
+  "gpu_memory_used_gb": 16.61
+}

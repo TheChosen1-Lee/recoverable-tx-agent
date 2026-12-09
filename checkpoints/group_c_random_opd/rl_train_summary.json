@@ -1,0 +1,463 @@
+{
+  "mode": "random_opd",
+  "num_steps": 45,
+  "group_size": 4,
+  "teacher_mode": "oracle",
+  "teacher_budget": 45,
+  "teacher_calls_used": 28,
+  "teacher_tokens_used": 865,
+  "wall_time_sec": 4594.28,
+  "final_mean_reward": 0.943,
+  "history": [
+    {
+      "step": 1,
+      "task_id": "TRAIN_PG_0006_A",
+      "mean_reward": 0.065,
+      "group_success": "0/4",
+      "entropy": 0.0832,
+      "kl": 0.0011,
+      "opd_ce": 0.0006,
+      "teacher_calls_used": 2
+    },
+    {
+      "step": 2,
+      "task_id": "TRAIN_PG_0006_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 2
+    },
+    {
+      "step": 3,
+      "task_id": "TRAIN_PG_0021_A",
+      "mean_reward": 0.27,
+      "group_success": "0/4",
+      "entropy": 0.0942,
+      "kl": 0.0006,
+      "opd_ce": 0.0009,
+      "teacher_calls_used": 4
+    },
+    {
+      "step": 4,
+      "task_id": "TRAIN_PG_0001_A",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 4
+    },
+    {
+      "step": 5,
+      "task_id": "train_norm_cancel_0001",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 4
+    },
+    {
+      "step": 6,
+      "task_id": "TRAIN_PG_0021_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 4
+    },
+    {
+      "step": 7,
+      "task_id": "TRAIN_PG_0030_A",
+      "mean_reward": 0.295,
+      "group_success": "0/4",
+      "entropy": 0.0037,
+      "kl": 0.0,
+      "opd_ce": 0.0001,
+      "teacher_calls_used": 6
+    },
+    {
+      "step": 8,
+      "task_id": "TRAIN_PG_0030_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 6
+    },
+    {
+      "step": 9,
+      "task_id": "TRAIN_PG_0001_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 6
+    },
+    {
+      "step": 10,
+      "task_id": "train_norm_ret_0002",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 6
+    },
+    {
+      "step": 11,
+      "task_id": "TRAIN_PG_0033_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.001,
+      "teacher_calls_used": 8
+    },
+    {
+      "step": 12,
+      "task_id": "TRAIN_PG_0033_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 8
+    },
+    {
+      "step": 13,
+      "task_id": "TRAIN_PG_0036_A",
+      "mean_reward": 0.29,
+      "group_success": "0/4",
+      "entropy": 0.0591,
+      "kl": 0.0086,
+      "opd_ce": 0.0002,
+      "teacher_calls_used": 10
+    },
+    {
+      "step": 14,
+      "task_id": "TRAIN_PG_0002_A",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 10
+    },
+    {
+      "step": 15,
+      "task_id": "train_norm_cancel_0003",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 10
+    },
+    {
+      "step": 16,
+      "task_id": "TRAIN_PG_0036_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 10
+    },
+    {
+      "step": 17,
+      "task_id": "TRAIN_PG_0039_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0009,
+      "teacher_calls_used": 12
+    },
+    {
+      "step": 18,
+      "task_id": "TRAIN_PG_0039_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 12
+    },
+    {
+      "step": 19,
+      "task_id": "TRAIN_PG_0002_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 12
+    },
+    {
+      "step": 20,
+      "task_id": "train_norm_ret_0004",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 12
+    },
+    {
+      "step": 21,
+      "task_id": "TRAIN_PG_0045_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0548,
+      "teacher_calls_used": 14
+    },
+    {
+      "step": 22,
+      "task_id": "TRAIN_PG_0045_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 14
+    },
+    {
+      "step": 23,
+      "task_id": "TRAIN_PG_0048_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0002,
+      "teacher_calls_used": 16
+    },
+    {
+      "step": 24,
+      "task_id": "TRAIN_PG_0003_A",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 16
+    },
+    {
+      "step": 25,
+      "task_id": "train_inquiry_c_0004",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 16
+    },
+    {
+      "step": 26,
+      "task_id": "TRAIN_PG_0048_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 16
+    },
+    {
+      "step": 27,
+      "task_id": "TRAIN_PG_0051_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.001,
+      "teacher_calls_used": 18
+    },
+    {
+      "step": 28,
+      "task_id": "TRAIN_PG_0051_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 18
+    },
+    {
+      "step": 29,
+      "task_id": "TRAIN_PG_0003_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 18
+    },
+    {
+      "step": 30,
+      "task_id": "train_norm_ret_0005",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 18
+    },
+    {
+      "step": 31,
+      "task_id": "TRAIN_PG_0054_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0009,
+      "teacher_calls_used": 20
+    },
+    {
+      "step": 32,
+      "task_id": "TRAIN_PG_0054_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 20
+    },
+    {
+      "step": 33,
+      "task_id": "TRAIN_PG_0057_A",
+      "mean_reward": 0.545,
+      "group_success": "1/4",
+      "entropy": 0.0988,
+      "kl": 0.0161,
+      "opd_ce": 0.0009,
+      "teacher_calls_used": 22
+    },
+    {
+      "step": 34,
+      "task_id": "TRAIN_PG_0004_A",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 22
+    },
+    {
+      "step": 35,
+      "task_id": "train_norm_ret_0006",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 22
+    },
+    {
+      "step": 36,
+      "task_id": "TRAIN_PG_0057_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 22
+    },
+    {
+      "step": 37,
+      "task_id": "TRAIN_PG_0060_A",
+      "mean_reward": 0.3,
+      "group_success": "0/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0204,
+      "teacher_calls_used": 24
+    },
+    {
+      "step": 38,
+      "task_id": "TRAIN_PG_0060_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 24
+    },
+    {
+      "step": 39,
+      "task_id": "TRAIN_PG_0004_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 24
+    },
+    {
+      "step": 40,
+      "task_id": "train_norm_cancel_0007",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 24
+    },
+    {
+      "step": 41,
+      "task_id": "TRAIN_PG_0072_A",
+      "mean_reward": 0.8,
+      "group_success": "2/4",
+      "entropy": 0.0683,
+      "kl": 0.0096,
+      "opd_ce": 0.0017,
+      "teacher_calls_used": 26
+    },
+    {
+      "step": 42,
+      "task_id": "TRAIN_PG_0072_B",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 26
+    },
+    {
+      "step": 43,
+      "task_id": "TRAIN_PG_0078_A",
+      "mean_reward": -0.17,
+      "group_success": "0/4",
+      "entropy": 0.0038,
+      "kl": 0.0,
+      "opd_ce": 0.0001,
+      "teacher_calls_used": 28
+    },
+    {
+      "step": 44,
+      "task_id": "TRAIN_PG_0005_A",
+      "mean_reward": 1.3,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 28
+    },
+    {
+      "step": 45,
+      "task_id": "train_norm_cancel_0008",
+      "mean_reward": 1.0,
+      "group_success": "4/4",
+      "entropy": 0.0,
+      "kl": 0.0,
+      "opd_ce": 0.0,
+      "teacher_calls_used": 28
+    }
+  ]
+}

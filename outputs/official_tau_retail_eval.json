@@ -1,0 +1,42 @@
+[
+  {
+    "agent_name": "Base + StrongPrompt",
+    "num_tasks": 17,
+    "language": "zh_structured",
+    "pass_rate": 0.0,
+    "goal_rate": 0.0,
+    "zero_violation_rate": 1.0,
+    "avg_tool_calls": 0.0,
+    "avg_tokens": 442.9
+  },
+  {
+    "agent_name": "Group A: SFT",
+    "num_tasks": 17,
+    "language": "zh_structured",
+    "pass_rate": 0.8824,
+    "goal_rate": 0.8824,
+    "zero_violation_rate": 0.8824,
+    "avg_tool_calls": 3.0,
+    "avg_tokens": 241.2
+  },
+  {
+    "agent_name": "Group B: SFT -> Multi-turn GRPO",
+    "num_tasks": 17,
+    "language": "zh_structured",
+    "pass_rate": 0.8824,
+    "goal_rate": 0.8824,
+    "zero_violation_rate": 0.8824,
+    "avg_tool_calls": 3.0,
+    "avg_tokens": 241.2
+  },
+  {
+    "agent_name": "Group D: B + Targeted Fault OPD",
+    "num_tasks": 17,
+    "language": "zh_structured",
+    "pass_rate": 0.8824,
+    "goal_rate": 0.8824,
+    "zero_violation_rate": 0.8824,
+    "avg_tool_calls": 3.0,
+    "avg_tokens": 241.2
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "#W10001": {
+    "order_id": "#W10001",
+    "user_id": "mei_lin_101",
+    "status": "delivered",
+    "items": [
+      {
+        "name": "Waterproof Trench Coat",
+        "product_id": "prod_coat_01",
+        "item_id": "item_coat_blk_m",
+        "price": 160.0,
+        "options": {"color": "black", "size": "M"}
+      },
+      {
+        "name": "Merino Wool Scarf",
+        "product_id": "prod_scarf_02",
+        "item_id": "item_scarf_grey",
+        "price": 45.0,
+        "options": {"color": "grey", "material": "merino"}
+      }
+    ],
+    "fulfillments": [
+      {"tracking_id": ["TRK9901"], "item_ids": ["item_coat_blk_m", "item_scarf_grey"]}
+    ],
+    "payment_history": [
+      {"transaction_type": "payment", "amount": 205.0, "payment_method_id": "credit_card_4401"}
+    ],
+    "return_items": [],
+    "exchange_items": []
+  },
+  "#W10002": {
+    "order_id": "#W10002",
+    "user_id": "mei_lin_101",
+    "status": "pending",
+    "items": [
+      {
+        "name": "Chelsea Leather Boots",
+        "product_id": "prod_boots_03",
+        "item_id": "item_boots_brn_41",
+        "price": 210.0,
+        "options": {"color": "brown", "size": "41"}
+      }
+    ],
+    "fulfillments": [],
+    "payment_history": [
+      {"transaction_type": "payment", "amount": 210.0, "payment_method_id": "credit_card_4401"}
+    ],
+    "return_items": [],
+    "exchange_items": []
+  },
+  "#W20001": {
+    "order_id": "#W20001",
+    "user_id": "alex_chen_202",
+    "status": "delivered",
+    "items": [
+      {
+        "name": "Chelsea Leather Boots",
+        "product_id": "prod_boots_03",
+        "item_id": "item_boots_blk_41",
+        "price": 210.0,
+        "options": {"color": "black", "size": "41"}
+      }
+    ],
+    "fulfillments": [
+      {"tracking_id": ["TRK9902"], "item_ids": ["item_boots_blk_41"]}
+    ],
+    "payment_history": [
+      {"transaction_type": "payment", "amount": 210.0, "payment_method_id": "paypal_8820"}
+    ],
+    "return_items": [],
+    "exchange_items": []
+  },
+  "#W20002": {
+    "order_id": "#W20002",
+    "user_id": "alex_chen_202",
+    "status": "pending",
+    "items": [
+      {
+        "name": "Waterproof Trench Coat",
+        "product_id": "prod_coat_01",
+        "item_id": "item_coat_navy_m",
+        "price": 160.0,
+        "options": {"color": "navy", "size": "M"}
+      }
+    ],
+    "fulfillments": [],
+    "payment_history": [
+      {"transaction_type": "payment", "amount": 160.0, "payment_method_id": "paypal_8820"}
+    ],
+    "return_items": [],
+    "exchange_items": []
+  }
+}

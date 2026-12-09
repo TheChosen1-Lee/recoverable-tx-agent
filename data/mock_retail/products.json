@@ -1,0 +1,62 @@
+{
+  "prod_coat_01": {
+    "name": "Waterproof Trench Coat",
+    "product_id": "prod_coat_01",
+    "variants": {
+      "item_coat_blk_m": {
+        "item_id": "item_coat_blk_m",
+        "options": {"color": "black", "size": "M"},
+        "available": true,
+        "price": 160.0
+      },
+      "item_coat_blk_l": {
+        "item_id": "item_coat_blk_l",
+        "options": {"color": "black", "size": "L"},
+        "available": true,
+        "price": 160.0
+      },
+      "item_coat_navy_m": {
+        "item_id": "item_coat_navy_m",
+        "options": {"color": "navy", "size": "M"},
+        "available": true,
+        "price": 160.0
+      }
+    }
+  },
+  "prod_scarf_02": {
+    "name": "Merino Wool Scarf",
+    "product_id": "prod_scarf_02",
+    "variants": {
+      "item_scarf_grey": {
+        "item_id": "item_scarf_grey",
+        "options": {"color": "grey", "material": "merino"},
+        "available": true,
+        "price": 45.0
+      },
+      "item_scarf_camel": {
+        "item_id": "item_scarf_camel",
+        "options": {"color": "camel", "material": "merino"},
+        "available": true,
+        "price": 45.0
+      }
+    }
+  },
+  "prod_boots_03": {
+    "name": "Chelsea Leather Boots",
+    "product_id": "prod_boots_03",
+    "variants": {
+      "item_boots_brn_41": {
+        "item_id": "item_boots_brn_41",
+        "options": {"color": "brown", "size": "41"},
+        "available": true,
+        "price": 210.0
+      },
+      "item_boots_blk_41": {
+        "item_id": "item_boots_blk_41",
+        "options": {"color": "black", "size": "41"},
+        "available": true,
+        "price": 210.0
+      }
+    }
+  }
+}

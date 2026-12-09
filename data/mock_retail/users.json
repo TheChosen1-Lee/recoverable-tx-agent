@@ -1,0 +1,60 @@
+{
+  "mei_lin_101": {
+    "user_id": "mei_lin_101",
+    "name": {
+      "first_name": "Mei",
+      "last_name": "Lin"
+    },
+    "email": "mei.lin@example.com",
+    "address": {
+      "address1": "88 Harbor Rd",
+      "address2": "Apt 4B",
+      "city": "Seattle",
+      "state": "WA",
+      "country": "USA",
+      "zip": "98101"
+    },
+    "payment_methods": {
+      "credit_card_4401": {
+        "source": "credit_card",
+        "brand": "visa",
+        "last_four": "4401",
+        "id": "credit_card_4401"
+      },
+      "gift_card_9001": {
+        "source": "gift_card",
+        "balance": 120.0,
+        "id": "gift_card_9001"
+      }
+    },
+    "orders": ["#W10001", "#W10002"]
+  },
+  "alex_chen_202": {
+    "user_id": "alex_chen_202",
+    "name": {
+      "first_name": "Alex",
+      "last_name": "Chen"
+    },
+    "email": "alex.chen@example.com",
+    "address": {
+      "address1": "420 Oak St",
+      "address2": "Suite 9",
+      "city": "Austin",
+      "state": "TX",
+      "country": "USA",
+      "zip": "73301"
+    },
+    "payment_methods": {
+      "paypal_8820": {
+        "source": "paypal",
+        "id": "paypal_8820"
+      },
+      "gift_card_9002": {
+        "source": "gift_card",
+        "balance": 50.0,
+        "id": "gift_card_9002"
+      }
+    },
+    "orders": ["#W20001", "#W20002"]
+  }
+}
